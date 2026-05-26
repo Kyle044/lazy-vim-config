@@ -22,3 +22,5 @@ vim.keymap.set("n", "<leader>fg", builtin.live_grep, { desc = "Search Text" })
 
 -- escape on terminal
 vim.keymap.set("t", "<Esc>", [[<C-\><C-n>]])
+
+vim.keymap.set("n", "<leader>gg", "<cmd>Neogit<cr>", { desc = "Open Neogit" })
